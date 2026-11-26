@@ -1,0 +1,54 @@
+# Virtual environments
+ai-lab-env/
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Datasets
+data/raw/
+data/processed/
+
+# AI model checkpoints
+checkpoints/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Experiment outputs
+runs/
+wandb/
+outputs/
+
+# Logs
+*.log
