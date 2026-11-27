@@ -1,97 +1,32 @@
 # AI Engineering Lab
 
-> Always learning. Always building. Always evolving.
+A personal study repository for building software engineering and AI fundamentals through hands-on Python practice, debugging, and independent assessments.
 
-A personal learning laboratory dedicated to developing a strong foundation in AI engineering through hands-on implementation, systematic experimentation, and continuous improvement.
+## Roadmap
 
-## Overview
+1. Python programming and computer science
+2. Mathematics for AI and data analysis
+3. Machine learning, deep learning, and computer vision
+4. Applied projects and experiments, with topics such as medical AI and NLP/LLMs
 
-This repository documents my journey toward becoming an AI engineer, from fundamental programming and mathematics to machine learning, deep learning, and medical AI.
+Software engineering, technical English, and research skills develop throughout the roadmap.
 
-Rather than simply using existing tools and models, my goal is to understand how they work, implement core concepts independently, and evaluate their performance through reproducible experiments.
+## Study workflow
 
-## Learning Objectives
+Explain the concept, implement it independently, debug and verify the result, and record what needs review. Use AI for hints and feedback during study. Keep assisted revisions and independent assessments distinct.
 
-- Build strong programming and computer science fundamentals.
-- Understand the mathematical principles behind artificial intelligence.
-- Implement machine learning and deep learning algorithms.
-- Develop, evaluate, and deploy AI models.
-- Improve debugging and software engineering skills.
-- Explore computer vision and medical AI.
-- Strengthen technical communication and research skills.
+Keep a unit note, a practice script, and a short dated log when each has something worth revisiting. Add directories, tests, templates, configuration, or automation when the work calls for them.
 
-## Curriculum
+## Development environment
 
-| Module | Learning Area | Status |
-|---|---|---|
-| 01 | Python Programming | Not Started |
-| 02 | Computer Science | Not Started |
-| 03 | Mathematics for AI | Not Started |
-| 04 | Data Analysis | Not Started |
-| 05 | Machine Learning | Not Started |
-| 06 | Deep Learning | Not Started |
-| 07 | Computer Vision | Not Started |
-| 08 | Medical AI | Not Started |
-| 09 | Software Engineering | Not Started |
-| 10 | LLM & NLP | Not Started |
-| 11 | Research & Experimentation | Not Started |
-| 12 | Technical English | Not Started |
+Python 3.12.16 on macOS, with Git and VS Code. The local virtual environment is `ai-lab-env/`. The current exercises use no third-party packages.
 
-## Learning Methodology
+```sh
+source ai-lab-env/bin/activate
+python 01-python/exercises/01-variables-and-data-types.py
+```
 
-**Understand → Implement → Debug → Evaluate → Document**
+## Repository structure
 
-Each learning module follows a structured process:
-
-1. Understand fundamental concepts.
-2. Implement solutions independently.
-3. Debug and analyze errors.
-4. Apply knowledge to practical problems.
-5. Evaluate results and limitations.
-6. Document findings and lessons learned.
-
-AI-assisted tools are used for guidance, feedback, and code review rather than as a substitute for independent problem-solving.
-
-## Planned Technology Stack
-
-| Category | Technologies |
-|---|---|
-| Programming | Python |
-| Data Analysis | NumPy, Pandas, Matplotlib |
-| Machine Learning | scikit-learn |
-| Deep Learning | PyTorch |
-| Computer Vision | OpenCV |
-| Backend | FastAPI |
-| Database | SQL |
-| Development | Git, GitHub, VS Code, Linux |
-| Testing & Deployment | pytest, Docker |
-
-## Repository Organization
-
-| Directory | Description |
-|---|---|
-| `curriculum/` | Learning plans and curriculum |
-| `01-python/` | Python fundamentals and implementations |
-| `assessments/` | Competency assessments and reviews |
-| `mini-projects/` | Practical learning projects |
-| `learning-logs/` | Daily and weekly learning records |
-| `templates/` | Documentation and experiment templates |
-
-Additional modules will be added as learning progresses.
-
-## Development Environment
-
-- Python 3.12
-- macOS
-- Visual Studio Code
-- Git & GitHub
-
-## Long-Term Direction
-
-My long-term interests include artificial intelligence, computer vision, and medical imaging.
-
-Through this repository, I aim to develop the technical foundations necessary to build reliable AI systems and grow as an engineer.
-
----
-
-*Still a work in progress, but always moving forward.*
+- [`01-python/`](01-python/README.md) — Python curriculum, notes, and exercises
+- [`learning-logs/`](learning-logs/) — dated assessments and reflections

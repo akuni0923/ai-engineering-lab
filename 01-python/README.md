@@ -1,20 +1,14 @@
 # Module 01 — Python Programming
 
-## Overview
+## 학습 목표
 
-Python의 기본 문법부터 객체지향 프로그래밍, 디버깅, 테스트까지 학습한다. 단순한 문법 암기가 아닌 독립적인 문제 해결 능력을 확보하는 것을 목표로 한다.
+Python의 기본 문법부터 객체지향 프로그래밍, 디버깅, 테스트까지 익히고 독립적으로 작은 프로그램을 작성한다.
 
-## Learning Environment
-
-- Python 3.12.16
-- Virtual Environment: ai-lab-env
-- IDE: Visual Studio Code
-
-## Curriculum
+## 학습 목차
 
 | Unit | Topic | Status |
 |---|---|---|
-| 01 | Variables and Data Types | Not Started |
+| 01 | Variables and Data Types ([노트](notes/01-variables-and-data-types.md) · [실습](exercises/01-variables-and-data-types.py)) | Needs Review |
 | 02 | Operators and Expressions | Not Started |
 | 03 | Conditional Statements | Not Started |
 | 04 | Loops and Iteration | Not Started |
@@ -33,73 +27,23 @@ Python의 기본 문법부터 객체지향 프로그래밍, 디버깅, 테스트
 | 17 | Type Hints | Not Started |
 | 18 | Iterators and Generators | Not Started |
 
-Units 01–16 are core topics. Units 17–18 are supplementary topics that may be studied after completing the fundamentals.
+Unit 01–16은 핵심 단원, Unit 17–18은 보충 단원이다.
 
-## Directory Structure
-
-| Directory | Description |
-|---|---|
-| notes/ | 개념 및 이론 정리 |
-| examples/ | 학습용 예제 코드 |
-| exercises/ | 직접 해결한 실습 문제 |
-| challenges/ | 독립적인 응용 문제 |
-| tests/ | 코드 검증 및 테스트 |
-
-## Learning Resources
-
-### Primary Resources
+## 주요 참고 자료
 
 - [점프 투 파이썬](https://wikidocs.net/book/1)
 - [Python 3.12 공식 자습서](https://docs.python.org/ko/3.12/tutorial/)
+- [Baekjoon Online Judge](https://acmicpc.net/)
+- [Exercism Python Track](https://exercism.org/tracks/python)
 
-### Practice Resources
+## 모듈 완료 기준
 
-- [Baekjoon Online Judge](https://www.acmicpc.net/)
-- [Exercism — Python Track](https://exercism.org/tracks/python)
+- [ ] 기본 자료형과 연산자, 조건문과 반복문을 사용해 문제를 독립적으로 해결한다.
+- [ ] 리스트와 딕셔너리로 데이터를 처리하고 CSV와 JSON을 읽고 쓴다.
+- [ ] 함수의 스코프, 객체 참조와 가변성을 설명하고 클래스와 객체로 프로그램을 구성한다.
+- [ ] 오류 메시지를 분석해 수정하고 기본 테스트를 작성한다.
+- [ ] 생성형 AI 없이 모듈 최종 평가에서 80점 이상을 받는다. 배점은 개념 이해 20점, 독립 구현 40점, 디버깅·테스트 25점, 코드 품질 15점이다.
 
-## Completion Criteria
+## 최종 미니 프로젝트
 
-- [ ] Python의 기본 자료형과 연산자를 이해한다.
-- [ ] 조건문과 반복문을 독립적으로 작성한다.
-- [ ] 리스트와 딕셔너리를 활용해 데이터를 처리한다.
-- [ ] 함수와 변수의 스코프를 설명한다.
-- [ ] 객체 참조와 가변성의 차이를 이해한다.
-- [ ] CSV 및 JSON 파일을 처리한다.
-- [ ] 클래스와 객체를 활용해 프로그램을 구성한다.
-- [ ] 오류 메시지를 분석하고 디버깅한다.
-- [ ] 기본적인 테스트 코드를 작성한다.
-- [ ] 최종 독립 코딩 평가를 통과한다.
-
-## Final Mini Project
-
-### Python Data Analysis CLI
-
-CSV 데이터를 읽어 검색, 필터링, 통계 계산, 결과 저장 기능을 제공하는 명령줄 프로그램을 개발한다.
-
-Requirements:
-
-- File input and output
-- Data validation
-- Data filtering
-- Statistical calculations
-- Modular functions
-- Exception handling
-- Basic testing
-- README documentation
-
-## Final Assessment
-
-- Conceptual Understanding: 20 points
-- Independent Implementation: 40 points
-- Debugging and Testing: 25 points
-- Code Quality: 15 points
-
-Total: 100 points
-
-Target score: 80 or above
-
-Assessment must be completed without generative AI assistance.
-
-## Learning Status
-
-Not Started
+**Python Data Analysis CLI**는 CSV 데이터를 읽고 입력을 검증한 뒤 검색, 필터링, 통계 계산, 결과 저장 기능을 제공한다. 기능별 함수, 예외 처리, 기본 테스트, 사용법 문서를 포함한다.
