@@ -16,6 +16,8 @@ dist/
 
 # Testing and coverage
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .coverage
 htmlcov/
 
@@ -26,6 +28,17 @@ htmlcov/
 .env
 .env.*
 !.env.example
+secrets/
+credentials.json
+*.pem
+*.key
+
+# Private records and Excel workbooks
+private/
+*.[xX][lL][sS]
+*.[xX][lL][sS][xX]
+*.[xX][lL][sS][mM]
+*.[xX][lL][sS][bB]
 
 # IDE settings
 .vscode/
@@ -35,8 +48,8 @@ htmlcov/
 .DS_Store
 
 # Datasets
-data/raw/
-data/processed/
+data/
+datasets/
 
 # AI model checkpoints
 checkpoints/
@@ -44,6 +57,10 @@ checkpoints/
 *.pth
 *.onnx
 *.safetensors
+*.ckpt
+*.joblib
+*.tflite
+*.keras
 
 # Experiment outputs
 runs/
