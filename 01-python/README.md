@@ -1,4 +1,4 @@
-# Module 01 — Python Programming
+# P01 · Python Programming
 
 ## 학습 목표
 
@@ -6,28 +6,28 @@ Python의 기본 문법부터 객체지향 프로그래밍, 디버깅, 테스트
 
 ## 학습 목차
 
-| Unit | Topic | Status |
+| Module ID | Topic | Initial priority |
 |---|---|---|
-| 01 | Variables and Data Types ([노트](notes/01-variables-and-data-types.md) · [실습](exercises/01-variables-and-data-types.py)) | Needs Review |
-| 02 | Operators and Expressions | Not Started |
-| 03 | Conditional Statements | Not Started |
-| 04 | Loops and Iteration | Not Started |
-| 05 | Strings | Not Started |
-| 06 | Lists and Tuples | Not Started |
-| 07 | Dictionaries and Sets | Not Started |
-| 08 | Functions and Scope | Not Started |
-| 09 | References and Mutability | Not Started |
-| 10 | Comprehensions | Not Started |
-| 11 | File Handling | Not Started |
-| 12 | Exception Handling | Not Started |
-| 13 | Modules and Packages | Not Started |
-| 14 | Object-Oriented Programming | Not Started |
-| 15 | Debugging | Not Started |
-| 16 | Testing | Not Started |
-| 17 | Type Hints | Not Started |
-| 18 | Iterators and Generators | Not Started |
+| PY01 | Variables and Data Types ([노트](notes/01-variables-and-data-types.md) · [실습](exercises/01-variables-and-data-types.py)) | Review |
+| PY02 | Operators and Expressions | Required |
+| PY03 | Conditional Statements | Required |
+| PY04 | Loops and Iteration | Required |
+| PY05 | Strings | Required |
+| PY06 | Lists and Tuples | Required |
+| PY07 | Dictionaries and Sets | Required |
+| PY08 | Functions and Scope | Required |
+| PY09 | References and Mutability | Required |
+| PY10 | Comprehensions | Required |
+| PY11 | File Handling, CSV, JSON | Required |
+| PY12 | Exception Handling | Required |
+| PY13 | Modules and Packages | Required |
+| PY14 | Object-Oriented Programming | Required |
+| PY15 | Debugging | Required |
+| PY16 | Unit Testing | Required |
+| PY17 | Type Hints | Optional |
+| PY18 | Iterators and Generators | Optional |
 
-Unit 01–16은 핵심 단원, Unit 17–18은 보충 단원이다.
+[DAY 01 기록](../learning-logs/2026-11-27.md)의 PY01 최초 평가는 Needs Review다. 비교 과제를 독립 재구현하고 검증한 뒤 새 증거를 남긴다. 최신 모듈 상태는 Notion Curriculum에서 관리한다.
 
 ## 주요 참고 자료
 
@@ -44,6 +44,6 @@ Unit 01–16은 핵심 단원, Unit 17–18은 보충 단원이다.
 - [ ] 오류 메시지를 분석해 수정하고 기본 테스트를 작성한다.
 - [ ] 생성형 AI 없이 모듈 최종 평가에서 80점 이상을 받는다. 배점은 개념 이해 20점, 독립 구현 40점, 디버깅·테스트 25점, 코드 품질 15점이다.
 
-## 최종 미니 프로젝트
+## Foundation 프로젝트
 
-**Python Data Analysis CLI**는 CSV 데이터를 읽고 입력을 검증한 뒤 검색, 필터링, 통계 계산, 결과 저장 기능을 제공한다. 기능별 함수, 예외 처리, 기본 테스트, 사용법 문서를 포함한다.
+**PRJ01 · AI Dataset Inspector**에서 Python을 적용한다. 이미지 데이터셋 형식 하나를 선택하고 폴더 구조, 라벨 누락, 클래스 분포, 동일 파일을 검사한다. CSV·JSON 보고서, 잘못된 입력 경로 처리, 간단한 테스트와 README를 작성한다. 프로젝트 실행 주차는 W04다.
